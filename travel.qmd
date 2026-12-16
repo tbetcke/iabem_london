@@ -44,4 +44,3 @@ We'll add details of the location of the conference within UCL here once they're
 <img src="portico.png" class="portico" alt="UCL's portico in blue ink, with a curved triangular mesh behind the dome.">
 </div>
 </div>
-
