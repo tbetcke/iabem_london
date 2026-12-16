@@ -11,13 +11,10 @@ project:
     - "!CNAME"
     - "!tests"
 
-resources:
-  - "static/*"
-
 website:
   title: "IABEM 2027"
   description: "Symposium of the International Association for Boundary Element Methods"
-  favicon: static/assets/icon.png
+  favicon: icon.png
   open-graph: true
 
   navbar:
