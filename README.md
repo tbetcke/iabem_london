@@ -9,3 +9,7 @@ quarto preview
 ```
 
 Alternatively, you can install VS Code's Quarto plugin and use its preview function.
+
+## License
+The content of the CCMI website and this repository is licensed under a
+[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license](LICENSE.txt).
