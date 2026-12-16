@@ -13,6 +13,10 @@ pagetitle: "IABEM 2027, 20–22 July,· UCL, London"
 
 <div class="two-columns">
 <div class="main-column">
+
+## IABEM 2027
+IABEM will be held on 20&ndash;22 July at University College London in the UK.
+
 ## Scientific topics
 We welcome contributions on all aspects of boundary element methods, including:
 
@@ -25,8 +29,8 @@ We welcome contributions on all aspects of boundary element methods, including:
 - Applications in acoustics, electromagnetics, elasticity and fluid mechanics
 - Industrial applications and emerging research directions
 
-## Visiting UCL
-Our <a href="travel.html">travel guide</a> covers routes to UCL from Heathrow and Gatwick, nearby hotels and UCL summer rooms.
+## Travel and Accommodation
+Our <a href="travel.html">travel and accommodation page</a> covers routes to UCL from Heathrow and Gatwick airports, nearby hotels and UCL summer rooms.
 
 ## Local organisers
 Timo Betcke, David Hewett and Matthew Scroggs
