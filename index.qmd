@@ -7,9 +7,7 @@ pagetitle: "IABEM 2027, 20–22 July,· UCL, London"
   <div class="main-title"><span class='symposium'>Symposium of the</span> International Association for Boundary Element Methods</div>
   <p class="when"><time datetime="2027-07-20">20&ndash;22 July 2027</time></p>
   <p class="where">University College London, Bloomsbury</p>
-</div>
-<img src="portico.png" class="portico" alt="UCL's portico in blue ink, with a curved triangular mesh behind the dome.">
-</div>
+</div><img src="portico.png" class="portico" alt="UCL's portico in blue ink, with a curved triangular mesh behind the dome."></div>
 
 
 
