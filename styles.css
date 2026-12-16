@@ -14,37 +14,36 @@ body {
     font:1.16rem/1.56 Arial,Helvetica,sans-serif;
     color:var(--text);
     background:var(--paper);
+    min-height:100vh;
 }
-.wrap {
-    width:min(89%,70rem);
+nav, main, footer {
+    width:min(89%,70rem) !important;
     margin-inline:auto;
-}
-h1,h2,h3,p,ul,dl,dd,figure {
-    margin:0;
 }
 h1,h2,h3,h4,h5,h6 {
     color:var(--ink);
     font-weight:700;
     line-height:1.2;
     text-wrap:balance;
+    border-bottom:none !important;
 }
-h2,h3,h4,h5,h6 {
+h1,h2,h3,h4,h5,h6 {
     margin-bottom:0.5em;
-}
-h3,h4,h5,h6 {
     margin-top:1em;
 }
 strong.deadline {
-    color:var(--accent);
+    color:var(--accent) !important;
     white-space:nowrap;
 }
 p+p{
     margin-top:.85em;
 }
 a {
-    color:var(--ink);
+    color:var(--ink) !important;
+    text-decoration: underline !important;
+    transition: none !important;
     &:hover {
-        color:var(--accent);
+        color:var(--accent) !important;
     }
     &:focus-visible {
         outline:3px solid #0761aa;
@@ -54,41 +53,53 @@ a {
 img {
     display:block;
     width:100%;
-    height:auto;
+    height: auto;
 }
-.mast,nav,footer {
+img.portico {
+    aspect-ratio: 937 / 602;
+}
+nav,footer {
     display:flex;
     justify-content:space-between;
     align-items:center;
     gap:1rem;
 }
-.mast {
+nav {
     padding:1.15rem 0 1rem;
     border-bottom:1px solid var(--ink);
 }
-.wordmark {
+a.navbar-brand {
+    text-decoration:none !important;
+}
+.navbar-title {
     font-size:clamp(1.8rem,3vw,2.5rem);
     font-weight:700;
     text-decoration:none;
     line-height:1.2;
     color:var(--ink);
 }
-.wordmark .year,.when {color:var(--accent)}
+.navbar-title .year,.when {
+    color:var(--accent);
+}
+
+nav {
+    background: var(--paper) !important;
+}
 
 nav {
     gap:clamp(1.3rem,3.2vw,2.6rem);
     font-size:1.1rem;
 }
-nav a,.wordmark {
+nav a,.navbar-title {
     display:inline-flex;
     align-items:center;
     min-height:44px;
     gap:.22em;
 }
 nav a[aria-current] {
-    color:var(--ink);
+    color:var(--ink) !important;
     font-weight:bold;
-    text-decoration:none;
+    text-decoration:none !important;
 }
 .poster {
     display:grid;
@@ -99,10 +110,13 @@ nav a[aria-current] {
 .title {
     padding:clamp(1.75rem,3.5vw,3rem) 1.25rem clamp(1.75rem,3vw,3rem) 0;
     align-self:center;
-    & h1 {
+    & .main-title {
         font-size:clamp(1.5rem,2.66vw,2.12rem);
         line-height:1.2;
         overflow-wrap:anywhere;
+        color:var(--ink);
+        font-weight:700;
+        text-wrap:balance;
         & .symposium {
             display:block;
             font-weight:400;
@@ -122,78 +136,29 @@ nav a[aria-current] {
     margin-top:.2em;
     line-height:1.35;
 }
-.conference,.guide {
+.two-columns {
     display:grid;
     grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);
     gap:clamp(2rem,4vw,3rem) 8%;
     margin-top:clamp(2rem,3.6vw,3rem);
 }
-.signature {
-    margin-top:1.15em;
-    color:#47586b;
-    font-size:1.02rem;
-}
 .main-column {
     grid-area:1 / 1 / 3 / 2;
 }
-#important-dates h2,.campus h2 {
-    color:var(--accent);
-}
-    font-weight:bold;
-}
-dt:not(:first-of-type) {
-    margin-top:1.05em;
-}
-.topics {
+ul {
     padding-left:1.1em;
     margin-top:.9em;
 }
-.topics li {
+li {
     padding-left:.25em;
     margin-bottom:.55em;
 }
-.topics li::marker {
+li::marker {
     color:var(--accent);
-}
-.main-column section+section,.directions section+section {
-    margin-top:2.4rem;
-}
-.travel-head {
-    padding:2.3rem 0 1.9rem;
-    border-bottom:1px solid var(--line);
-}
-.travel-head p {
-    margin-top:.55rem;
-    font-size:1.2rem;
-}
-.travel-head span {
-    color:var(--accent);
-    margin-left:1.1rem;
-    font-weight:bold;
-}
-.guide {
-    grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);
-}
-.campus figure {
-    margin-block:1.1rem;
-}
-.campus figcaption {
-    border-top:1px solid var(--ink);
-    padding-top:.4rem;
-    font-size:1rem;
-}
-.entry+.entry {
-    margin-top:1.55rem;
-}
-.entry h3 {
-    margin-bottom:.45em;
-}.entry h3 a {
-    color:var(--ink);
-    text-decoration-color:var(--accent);
 }
 footer {
     margin-top:3.5rem;
-    padding:1.25rem 0 2rem;
+    padding:1.25rem 0 1.25rem 0;
     border-top:1px solid var(--ink);
     font-size:1rem;
     color:#47586b;
@@ -203,11 +168,11 @@ footer a {
 }
 
 @media(max-width:680px) {
-    .title h1 {font-size:clamp(1.4rem,5.9vw,1.9rem)}
+    .title .main-title {font-size:clamp(1.4rem,5.9vw,1.9rem)}
 }
 @media(max-width:960px) {
-    .wrap {width:91%}
-    .conference,.guide {column-gap:5%}
+    header,main,footer {width:91%}
+    .two-columns {column-gap:5%}
     .poster {grid-template-columns:51% 49%}
     .where {font-size:1.08rem}
     .title {padding-right:0}
@@ -216,7 +181,7 @@ footer a {
 @media(max-width:780px) {
     .poster {grid-template-columns:54% 46%}
     h1 {font-size:1.9rem}
-    .conference {column-gap:6%}
+    .two-columns {column-gap:6%}
     .guide {grid-template-columns:1fr 1.6fr}
     .campus figure {margin-top:0}
     .travel-head h1 {font-size:2.2rem}
@@ -224,22 +189,22 @@ footer a {
     .signature strong {font-size:inherit}
 }
 @media(max-width:680px) {
-    .wrap {width:89%}
-    .mast {flex-wrap:wrap;gap:0;padding:.7rem 0 .2rem}
+    header,main,footer {width:89%}
+    header {flex-wrap:wrap;gap:0;padding:.7rem 0 .2rem}
     nav {gap:1.2rem;justify-content:start;flex-wrap:wrap;row-gap:0}
     nav a {min-height:44px}
-    .poster,.conference,.guide {display:block}
+    .poster,.two-columns {display:block}
     .title {padding:1.5rem 0 0}
     .poster img {width:min(100%,24rem);margin:-.45rem auto 0}
     h1 {font-size:clamp(1.65rem,6.35vw,2.1rem)}
     .when {margin-top:.7em}
     .where {margin-top:.15rem}
-    .conference,.guide {margin-top:1.65rem}
+    .two-columns {margin-top:1.65rem}
     .guide>* {margin-bottom:2.15rem}
     .main-column {display:contents}
     #travel-information {order:1;margin:0}
-    .conference {display:flex;flex-direction:column;gap:2.15rem}
-    .conference>* {margin:0}
+    .two-columns {display:flex;flex-direction:column;gap:2.15rem}
+    .two-columns>* {margin:0}
     h2 {margin-bottom:.55em}
     .travel-head {padding:1.5rem 0}
     .travel-head h1 {font-size:clamp(1.65rem,7vw,2.2rem)}
@@ -256,14 +221,30 @@ footer a {
 }
 @media(max-width:380px) {
     nav {font-size:.96rem;gap:.7rem;row-gap:0}
-    .wrap {width:91%}
+    header,main,footer {width:91%}
 }
 @media print {
     body {font-size:11pt}
-    .wrap {width:100%}
+    header,main,footer {width:100%}
     nav,.campus figure {display:none}
-    .conference {display:block}
-    .conference section {margin:1.5em 0}
-    h2,h3,dt {break-after:avoid}
+    .two-columns {display:block}
+    h2,h3 {break-after:avoid}
     li,.entry,dd {break-inside:avoid}
+}
+
+#quarto-search-results, .navbar-brand-logo {
+    display:none !important;
+}
+
+body.fullcontent, body .page-columns {
+    display: block !important;
+}
+
+#tagline {
+    display:block;
+    font-size:50%;
+}
+
+.collapse:not(.show) {
+    display:block;
 }

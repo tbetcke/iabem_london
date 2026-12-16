@@ -1,0 +1,55 @@
+---
+pagetitle: "IABEM 2027, 20–22 July,· UCL, London"
+---
+
+<div class="poster">
+<div class="title">
+  <div class="main-title"><span class='symposium'>Symposium of the</span> International Association for Boundary Element Methods</div>
+  <p class="when"><time datetime="2027-07-20">20&ndash;22 July 2027</time></p>
+  <p class="where">University College London, Bloomsbury</p>
+</div>
+<img src="portico.png" class="portico" alt="UCL's portico in blue ink, with a curved triangular mesh behind the dome.">
+</div>
+
+
+
+<div class="two-columns">
+<div class="main-column">
+## Scientific topics
+We welcome contributions on all aspects of boundary element methods, including:
+
+- Mathematical analysis of boundary integral equations
+- Boundary element discretisations and numerical analysis
+- Fast algorithms, hierarchical matrices and fast multipole methods
+- Iterative solvers and preconditioning
+- Time-domain boundary integral equations
+- High-performance computing and scientific software
+- Applications in acoustics, electromagnetics, elasticity and fluid mechanics
+- Industrial applications and emerging research directions
+
+## Visiting UCL
+Our <a href="travel.html">travel guide</a> covers routes to UCL from Heathrow and Gatwick, nearby hotels and UCL summer rooms.
+
+## Local organisers
+Timo Betcke, David Hewett and Matthew Scroggs
+
+</div>
+
+<div class="second-column">
+## Important dates
+
+### Talk submissions
+Talk submissions will open in early January 2027. The deadline for submissions is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.</p>
+
+### Registration
+Registration will open January 2027. The closing date for registration is <strong class='deadline'><time datetime="2027-04-16">16 April 2027</time></strong>.
+
+## Frank J. Rizzo Award
+IABEM will announce the recipient of the 2027 Frank J. Rizzo Award at the London symposium.
+
+Established in 2004, the award recognises lasting contributions to research and education in boundary integral equations and boundary element methods.
+
+[Award history and past recipients](https://sites.google.com/view/iabem/frank-j-rizzo-award)
+
+</div>
+</div>
