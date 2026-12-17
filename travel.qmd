@@ -1,0 +1,46 @@
+---
+title: Travel & accommodation
+---
+<div class="two-columns right-wide">
+<div class="main-column">
+## Getting to UCL from the airports
+### Heathrow (LHR)
+Follow the signs for the Underground and take the <strong>Piccadilly line</strong> towards central London.
+Stay on the train to <strong>Russell Square</strong>. Allow about an hour on the Tube, then 10&ndash;15 minutes on foot to UCL.
+
+From Russel Square station, walk West along Bernard Street towards Russell Square.
+[Walking route to UCL's main quad](https://www.google.com/maps/dir/?api=1&amp;origin=Russell+Square+Underground+Station+London&amp;destination=UCL+Main+Quad+Gower+Street+London&amp;travelmode=walking)
+
+### Gatwick (LGW)
+Gatwick's railway station is at the South Terminal. If you arrive at the North Terminal, take the free shuttle between the terminals.
+Take a <strong>Thameslink</strong> train calling at <strong>London St Pancras International</strong>. The train takes about 55 minutes.
+
+From St Pancras, you can walk West along Euston Road towards Euston station, then turn left onto Gower Street. Allow about 20 minutes.
+Alternatively, you can take a westbound Circle, Hammersmith & City, or Metropolitan line train from King's Cross St Pancras Underground station
+to <strong>Euston Square</strong>, then walk South along Gower Street. See
+[UCL's Gatwick guide](https://www.ucl.ac.uk/study/international/international-support/travel-london/getting-ucl/gatwick-airport) for other routes.
+
+### Step-free travel
+Russell Square station is not step-free. If you're coming from Heathrow, consider staying on the Piccadilly line to King's Cross St Pancras.
+For step-free routes and service updates, use the [TfL journey planner](https://tfl.gov.uk/plan-a-journey/) before you travel.
+
+## Where to stay
+These Bloomsbury hotels are within walking distance of UCL. Check July availability, prices and cancellation terms directly with each hotel.
+
+- <a href="https://www.imperialhotels.co.uk/">Imperial London Hotels</a>: You can compare rates at the Royal National, the Tavistock and the <a href="https://www.imperialhotels.co.uk/bedford-hotel/">Bedford Hotel</a> on the group's website.
+- <a href="https://www.ihg.com/holidayinn/hotels/gb/en/london/lonbl/hoteldetail">Holiday Inn London, Bloomsbury</a>: Coram Street, a short walk from Russell Square Underground station. The Piccadilly line runs directly from Heathrow to Russell Square.
+- <a href="https://www.grangehotels.com/hotels-london/the-beauchamp">Grange Beauchamp Hotel</a>: 24&ndash;27 Bedford Place, between Russell Square and Bloomsbury Square, near the British Museum.
+- <a href="https://montaguehotel.com/location-and-directions">The Montague on the Gardens</a>: 15 Montague Street. A more luxurious option beside the British Museum, a short walk from Russell Square station.
+- <a href="https://www.ucl.ac.uk/residences">UCL Summer Residences</a>: UCL opens its residences to visitors from 28 June to 7 September 2027. Check for single rooms in Bloomsbury as a lower-cost alternative to a hotel. Availability varies by residence.
+</div>
+
+<div class="side-column">
+## UCL Bloomsbury
+University College London<br>Gower Street<br>London WC1E 6BT<br>United Kingdom
+
+We'll add details of the location of the conference within UCL here once they're confirmed.
+
+[UCL campus map (PDF)](https://maps.ucl.ac.uk/downloads/campus-map.pdf)
+<img src="portico.png" class="portico" alt="UCL's portico in blue ink, with a curved triangular mesh behind the dome.">
+</div>
+</div>

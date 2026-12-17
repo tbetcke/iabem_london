@@ -1,0 +1,38 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!CLAUDE.md"
+    - "!AGENTS.md"
+    - "!CONTRIBUTING.md"
+    - "!README.md"
+    - "!LICENSE.txt"
+    - "!CNAME"
+    - "!tests"
+
+website:
+  title: "IABEM 2027"
+  description: "Symposium of the International Association for Boundary Element Methods"
+  favicon: icon.png
+  open-graph: true
+
+  navbar:
+    title: IABEM <span class="year">2027</span>
+    search: false
+    right:
+      - text: Home
+        file: index.qmd
+      - text: Travel & accommodation
+        file: travel.qmd
+
+format:
+  html:
+    css: styles.css
+    toc: false
+    smooth-scrolling: true
+    anchor-sections: false
+    include-after-body: "templates/footer.html"
+
+execute:
+  freeze: auto
