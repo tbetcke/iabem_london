@@ -11,7 +11,7 @@ You can submit an abstract for any content type using [this Microsoft form](http
 The deadline for submitting talks and tutorials is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.
 The deadline for submitting posters is <strong class='deadline'><time datetime="2027-07-25">25 June 2027</time></strong>.
 
-We welcome submissions from people from any background and at and career stage.
+We welcome submissions from people from any background and at any career stage.
 
 ### Talks
 Talks at IABEM 2027 will be 15 minutes long. We are planning for there to be a single track of
