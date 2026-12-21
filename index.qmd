@@ -41,7 +41,7 @@ Timo Betcke, David Hewett and Matthew Scroggs
 ## Important dates
 
 ### Talk submissions
-Talk submissions will open in early January 2027. The deadline for submissions is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.</p>
+Talk submissions will open in early January 2027. The deadline for submissions is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.
 
 ### Registration
 Registration will open January 2027. The closing date for registration is <strong class='deadline'><time datetime="2027-04-16">16 April 2027</time></strong>.
