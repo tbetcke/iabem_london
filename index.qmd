@@ -40,8 +40,16 @@ Timo Betcke, David Hewett and Matthew Scroggs
 <div class="second-column">
 ## Important dates
 
-### Talk submissions
-Talk submissions will open in early January 2027. The deadline for submissions is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.
+### Talk, tutorial & poster submissions
+Submissions are now open.
+
+The deadline for submitting talks and tutorials is <strong class='deadline'><time datetime="2027-03-17">17 March 2027</time></strong>.
+The deadline for submitting posters is <strong class='deadline'><time datetime="2027-07-25">25 June 2027</time></strong>.
+
+Details of how to submit talks, tutorials and posters can be found on [the abstract submission page](talks.qmd).
+
+
+
 
 ### Registration
 Registration will open January 2027. The closing date for registration is <strong class='deadline'><time datetime="2027-04-16">16 April 2027</time></strong>.

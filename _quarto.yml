@@ -25,6 +25,8 @@ website:
         file: index.qmd
       - text: Travel & accommodation
         file: travel.qmd
+      - text: Abstract submission
+        file: talks.qmd
 
 format:
   html:
