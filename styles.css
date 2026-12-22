@@ -50,6 +50,7 @@ a {
     color:var(--ink) !important;
     text-decoration: underline !important;
     transition: none !important;
+    font-weight: inherit;
     &:hover {
         color:var(--accent) !important;
     }
